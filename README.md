@@ -1,4 +1,4 @@
-# PayGate — Payment Gateway Microservices
+# Payment Gateway Microservices
 
 A production-grade payment infrastructure built with Node.js microservices.
 
